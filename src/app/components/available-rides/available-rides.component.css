@@ -1,0 +1,153 @@
+.card {
+    background-color: #ffffff;
+    padding: 20px;
+    margin-bottom: 20px;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+    transition: transform 0.2s, box-shadow 0.2s;
+  }
+  
+  .card:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1);
+  }
+  
+  .filter-row {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-bottom: 20px;
+  }
+  
+  .filter-row select,
+  .filter-row input {
+    flex: 1;
+    padding: 10px;
+    border-radius: 8px;
+    border: 1px solid #ccc;
+    font-size: 1rem;
+  }
+  
+  .filter-row select:focus,
+  .filter-row input:focus {
+    outline: none;
+    border-color: #0d47a1;
+    box-shadow: 0 0 5px rgba(13, 71, 161, 0.3);
+  }
+  
+  button {
+    background-color: #0d47a1;
+    color: #fff;
+    padding: 10px 16px;
+    border: none;
+    border-radius: 8px;
+    font-size: 1rem;
+    font-weight: 500;
+    cursor: pointer;
+    transition: background-color 0.3s ease, transform 0.2s;
+  }
+  
+  button:hover {
+    background-color: #1976d2;
+    transform: translateY(-2px);
+  }
+  
+  .available-ride {
+    padding: 15px;
+    border-radius: 12px;
+    border: 1px solid #e0e0e0;
+    background-color: #fdfdfd;
+    gap: 10px;
+    margin-top: 15px;
+  }
+  
+  .ride-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 8px;
+    gap: 10px;
+  }
+  
+  .vehicle-type .badge {
+    font-weight: 500;
+    font-size: 0.9rem;
+  }
+  
+  .seats-badge {
+    padding: 4px 10px;
+    border-radius: 12px;
+    font-size: 0.85rem;
+    font-weight: 500;
+    color: #fff;
+    background-color: #ffb74d;
+  }
+  
+  .vehicle {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    gap: 10px;
+    font-size: 1rem;
+  }
+  
+  .vehicle-no {
+    font-weight: normal;
+    color: #333;
+  }
+  
+  .badge {
+    display: inline-block;
+    padding: 4px 10px;
+    border-radius: 12px;
+    font-size: 0.85rem;
+    font-weight: 500;
+    color: #fff;
+  }
+  
+  .badge-car {
+    background-color: #42a5f5;
+  }
+  
+  .badge-bike {
+    background-color: #66bb6a;
+  }
+  
+  .seats-badge {
+    padding: 3px 8px;
+    border-radius: 12px;
+    font-size: 0.8rem;
+    color: #fff;
+    align-items: flex-end;
+    background-color: #ffb74d;
+  }
+  
+  .ride-info {
+    display: flex;
+    flex-direction: column;
+    font-size: 0.95rem;
+  }
+  
+  .badge-small {
+    display: inline-block;
+    padding: 3px 8px;
+    border-radius: 12px;
+    font-size: 0.8rem;
+  }
+  
+  .small {
+    font-size: 0.9rem;
+    color: red;
+    margin-bottom: 12px;
+  }
+  
+  .ride-details {
+    line-height: 1.4;
+  }
+  
+  .time-match {
+    color: #1976d2;
+    font-weight: 500;
+    margin-top: 4px;
+  }
+  

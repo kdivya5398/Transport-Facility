@@ -1,0 +1,37 @@
+<div class="card">
+    <div *ngIf="bookedRides.length > 0; else noBookedRides">
+      <h3>Booked Rides</h3>
+      <div *ngFor="let ride of bookedRides" class="booked-ride">
+        <div class="ride-header">
+          <span class="vehicle-type">
+            <span
+              class="badge"
+              [ngClass]="ride.vehicleType === 'Car' ? 'badge-car' : 'badge-bike'"
+            >
+              {{ ride.vehicleType }}
+            </span>
+          </span>
+          <span class="seats-badge">Vacant Seats: {{ ride.vacantSeats }}</span>
+        </div>
+        <div class="ride-info">
+          <span class="vehicle-no">VehicleNo: {{ ride.vehicleNo }}</span>
+          <span>EmployeeId: {{ ride.employeeId }}</span>
+          <span> Time: {{ ride.time | date : "short" }} </span>
+        </div>
+        <div class="ride-details">
+          <div>Pickup: {{ ride.pickupPoint }}</div>
+          <div>Destination: {{ ride.destination }}</div>
+        </div>
+      </div>
+    </div>
+    <ng-template #noBookedRides>
+      <div class="no-rides-card">
+        <div class="no-rides-content">
+          <div class="icon">🚗</div>
+          <h3>No Rides Booked Yet!</h3>
+          <p>🎉 You haven't booked any rides yet. Check available rides and book your ride now.</p>
+        </div>
+      </div>
+    </ng-template>    
+  </div>
+  

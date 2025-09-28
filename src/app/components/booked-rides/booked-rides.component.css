@@ -1,0 +1,135 @@
+.booked-ride {
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    padding: 16px;
+    margin-bottom: 12px;
+    box-shadow: 0 1px 4px rgba(0, 0, 0, 0.08);
+    background-color: #fafafa;
+    transition: transform 0.2s, box-shadow 0.2s;
+  }
+  
+  .booked-ride:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.15);
+  }
+  
+  .ride-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 10px;
+  }
+  
+  .badge {
+    padding: 4px 8px;
+    border-radius: 12px;
+    font-size: 0.8rem;
+    font-weight: 600;
+    color: #fff;
+  }
+  
+  .badge-car {
+    background-color: #0d47a1;
+  }
+  
+  .badge-bike {
+    background-color: #1976d2;
+  }
+  
+  .seats-badge {
+    font-size: 0.85rem;
+    font-weight: 500;
+    color: #0d47a1;
+    background-color: #e3f2fd;
+    padding: 4px 8px;
+    border-radius: 12px;
+  }
+  
+  .ride-info {
+    display: flex;
+    flex-direction: column; 
+    gap: 6px; 
+    margin-bottom: 8px;
+  }
+  
+  .ride-info span {
+    display: block; 
+  }
+  
+  .ride-details {
+    display: flex;
+    flex-direction: column; 
+    gap: 4px;
+    font-size: 0.9rem;
+  }
+  
+  .vehicle-no {
+    font-weight: 500;
+  }
+  
+  .badge-small {
+    background-color: #e3f2fd;
+    color: #0d47a1;
+    padding: 2px 6px;
+    border-radius: 8px;
+    font-size: 0.8rem;
+    margin-left: 4px;
+  }
+  
+  .ride-details {
+    font-size: 0.9rem;
+    display: flex;
+    gap: 16px;
+    flex-wrap: wrap;
+  }
+  
+  .no-rides-card {
+    border: 1px dashed #90caf9;
+    border-radius: 12px;
+    padding: 30px 20px;
+    text-align: center;
+    background: linear-gradient(135deg, #e3f2fd, #bbdefb);
+    color: #0d47a1;
+    margin-top: 20px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.08);
+    transition: transform 0.2s, box-shadow 0.2s;
+  }
+  
+  .no-rides-card:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 6px 12px rgba(0, 0, 0, 0.12);
+  }
+  
+  .no-rides-content .icon {
+    font-size: 3rem;
+    margin-bottom: 12px;
+  }
+  
+  .no-rides-content h3 {
+    font-size: 1.4rem;
+    margin-bottom: 8px;
+    font-weight: 600;
+  }
+  
+  .no-rides-content p {
+    font-size: 1rem;
+    margin-bottom: 16px;
+  }
+  
+  .browse-rides-btn {
+    background-color: #1976d2;
+    color: #fff;
+    border: none;
+    border-radius: 8px;
+    padding: 8px 20px;
+    font-size: 0.95rem;
+    font-weight: 500;
+    cursor: pointer;
+    transition: background-color 0.2s, transform 0.2s;
+  }
+  
+  .browse-rides-btn:hover {
+    background-color: #0d47a1;
+    transform: translateY(-2px);
+  }
+  

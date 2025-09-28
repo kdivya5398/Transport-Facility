@@ -1,0 +1,112 @@
+<div class="card">
+    <h3>Add New Ride (current day only)</h3>
+    <div class="small message-box" [class.show]="message">
+      {{ message }}
+    </div>
+    <form (ngSubmit)="submit()" [formGroup]="form">
+      <div class="form-row">
+        <div style="flex: 1; display: flex; flex-direction: column">
+          <label for="employeeId">Employee ID*</label>
+          <input
+            id="employeeId"
+            formControlName="employeeId"
+            placeholder="Enter Employee ID"
+            [ngClass]="{
+              'invalid-field': form.controls['employeeId'].invalid && message
+            }"
+          />
+        </div>
+        <div style="flex: 1; display: flex; flex-direction: column">
+          <label for="vehicleType">Vehicle Type*</label>
+          <select
+            id="vehicleType"
+            formControlName="vehicleType"
+            [ngClass]="{
+              'invalid-field': form.controls['vehicleType'].invalid && message
+            }"
+          >
+            <option>Car</option>
+            <option>Bike</option>
+          </select>
+        </div>
+      </div>
+  
+      <div class="form-row">
+        <div style="flex: 1; display: flex; flex-direction: column">
+          <label for="vehicleNo">Vehicle No*</label>
+          <input
+            id="vehicleNo"
+            formControlName="vehicleNo"
+            placeholder="Enter Vehicle No"
+            [ngClass]="{
+              'invalid-field': form.controls['vehicleNo'].invalid && message
+            }"
+          />
+        </div>
+        <div style="flex: 1; display: flex; flex-direction: column">
+          <label for="vacantSeats">Vacant Seats*</label>
+          <input
+            type="number"
+            id="vacantSeats"
+            formControlName="vacantSeats"
+            placeholder="Vacant Seats"
+            [ngClass]="{
+              'invalid-field': form.controls['vacantSeats'].invalid && message
+            }"
+          />
+        </div>
+      </div>
+  
+      <div class="form-row">
+        <div style="flex: 1; display: flex; flex-direction: column">
+          <label for="time">Ride Time*</label>
+          <input
+            type="datetime-local"
+            id="time"
+            formControlName="time"
+            [ngClass]="{
+              'invalid-field': form.controls['time'].invalid && message
+            }"
+          />
+        </div>
+      </div>
+  
+      <div class="form-row">
+        <div style="flex: 1; display: flex; flex-direction: column">
+          <label for="pickupPoint">Pick-up Point*</label>
+          <input
+            id="pickupPoint"
+            formControlName="pickupPoint"
+            placeholder="Pick-up Point"
+            [ngClass]="{
+              'invalid-field': form.controls['pickupPoint'].invalid && message
+            }"
+          />
+        </div>
+        <div style="flex: 1; display: flex; flex-direction: column">
+          <label for="destination">Destination*</label>
+          <input
+            id="destination"
+            formControlName="destination"
+            placeholder="Destination"
+            [ngClass]="{
+              'invalid-field': form.controls['destination'].invalid && message
+            }"
+          />
+        </div>
+      </div>
+  
+      <div class="form-submit">
+        <button type="submit">Add Ride</button>
+      </div>
+    </form>
+  </div>
+  
+  <div class="modal-backdrop" *ngIf="showModal">
+    <div class="modal">
+      <h3>Success 🎉</h3>
+      <p>Your ride was added successfully!</p>
+      <button (click)="closeModal()">OK</button>
+    </div>
+  </div>
+  

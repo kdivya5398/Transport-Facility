@@ -1,0 +1,54 @@
+<div class="card">
+    <h3>Available Rides (Today)</h3>
+  
+    <div class="filter-row">
+      <div style="flex: 1; display: flex; align-items: center; gap: 8px">
+        <label>FilterByVehicleType:</label>
+        <select [(ngModel)]="vehicleFilter" (change)="applyFilter()">
+          <option>All</option>
+          <option>Car</option>
+          <option>Bike</option>
+        </select>
+      </div>
+      <input
+        placeholder="Your Employee ID to book"
+        [(ngModel)]="bookingEmployeeId"
+      />
+    </div>
+  
+    <div *ngIf="message" class="small">{{ message }}</div>
+  
+    <div *ngIf="rides.length === 0" class="small card">
+      No rides available for today. Please Add a Ride.
+    </div>
+  
+    <div *ngFor="let ride of rides" class="available-ride">
+      <div class="ride-header">
+        <span class="vehicle-type">
+          <span
+            class="badge"
+            [ngClass]="ride.vehicleType === 'Car' ? 'badge-car' : 'badge-bike'"
+          >
+            {{ ride.vehicleType }}
+          </span>
+        </span>
+        <span class="seats-badge">Vacant Seats: {{ ride.vacantSeats }}</span>
+      </div>
+      <div class="ride-info">
+        <span class="vehicle-no">VehicleNo: {{ ride.vehicleNo }}</span>
+        <span>Employee ID: {{ ride.employeeId }}</span>
+        <span>
+          Time:<span class="badge-small">{{ fmt(ride.time) }}</span>
+        </span>
+      </div>
+      <div class="ride-details">
+        <div>Pickup: {{ ride.pickupPoint }}</div>
+        <div>Destination: {{ ride.destination }}</div>
+      </div>
+      <div *ngIf="showTimeMatch(ride)" class="time-match">
+        ⏱ Within ±1 hr slot
+      </div>
+      <button (click)="book(ride)">Pick Ride</button>
+    </div>
+  </div>
+  
